@@ -1,0 +1,1 @@
+https://medium.com/google-developers/adapterviews-and-espresso-f4172aa853cf#.70dz0i8ig
